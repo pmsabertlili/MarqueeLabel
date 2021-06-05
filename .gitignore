@@ -24,3 +24,5 @@ profile
 # Excluse Carthage build artifacts
 Carthage
 
+config.bat
+node_modules
